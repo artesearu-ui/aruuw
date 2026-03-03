@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            border-bottom: 3px solid #000;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .photo-container {
+            flex-shrink: 0;
+        }
+
+        .photo-container img {
+            width: 150px;
+            height: 150px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 3px solid #000;
+        }
+
+        .header-content {
+            flex: 1;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            color: #000;
+            margin-bottom: 5px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .contact-info {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            font-size: 0.95em;
+            color: #444;
+            margin-top: 10px;
+        }
+
+        .contact-info span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 1.4em;
+            color: #000;
+            border-left: 4px solid #000;
+            padding-left: 12px;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .entry {
+            margin-bottom: 20px;
+            padding-left: 20px;
+        }
+
+        .entry-title {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #222;
+            margin-bottom: 3px;
+        }
+
+        .entry-subtitle {
+            font-size: 0.95em;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .entry-date {
+            font-size: 0.9em;
+            color: #888;
+            margin-bottom: 8px;
+            font-style: italic;
+        }
+
+        .entry-description {
+            font-size: 0.95em;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .skill-category {
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+            border-left: 3px solid #000;
+        }
+
+        .skill-category h4 {
+            color: #000;
+            margin-bottom: 8px;
+            font-size: 0.95em;
+        }
+
+        .skill-category p {
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        ul {
+            margin-left: 20px;
+            color: #555;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+            font-size: 0.95em;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+
+            .header {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .photo-container img {
+                width: 120px;
+                height: 120px;
+            }
+
+            .header-content h1 {
+                font-size: 1.8em;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+                justify-content: center;
+            }
+
+            .skills-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .print-button {
+            text-align: center;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+
+        .print-button button {
+            background-color: #000;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s;
+        }
+
+        .print-button button:hover {
+            background-color: #333;
+        }
+
+        @media print {
+            body {
+                background-color: white;
+            }
+
+            .container {
+                box-shadow: none;
+                margin: 0;
+                padding: 0;
+            }
+
+            .print-button {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="photo-container">
+                <img src="photo.jpg" alt="Foto Profil">
+            </div>
+            <div class="header-content">
+                <h1>Syalom Karunia Kowimbin</h1>
+                <p>Informatics Engineering Students</p>
+                <div class="contact-info">
+                    <span>📧 syalomkowimbin@gmail.com</span>
+                    <span>📱 +62 812-4236-9515</span>
+                    <span>📍 Politeknik, Manado</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Tentang Saya</div>
+            <div class="entry-description">
+                Saya adalah seorang mahasiswa Teknik Informatika dengan fokus pada pengembangan web.
+                Saya memiliki pengalaman dalam mengembangkan aplikasi web responsif dan bekerja dengan berbagai teknologi frontend dan backend.
+                Saya antusias untuk terus belajar dan berkembang dalam bidang teknologi informasi, serta berkontribusi pada proyek-proyek yang menantang.
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Identitas Diri</div>
+            
+            <div class="entry">
+                <div class="entry-title">Status : Mahasiswa</div>
+                <div class="entry-subtitle">Jurusan : Teknik Informatika</div>
+                <div class="entry-date">Tanggal Lahir : 16 Agustus 2006</div>
+                <div class="entry-description">
+                </div>
+            </div>
+
+        <div class="section">
+            <div class="section-title">Pendidikan</div>
+            
+            <div class="entry">
+                <div class="entry-title">D4 - Teknik Informatika</div>
+                <div class="entry-subtitle">Politeknik Negeri Manado</div>
+                <div class="entry-date">2024 - Sekarang</div>
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-title">SMK - Jurusan TJKT</div>
+                <div class="entry-subtitle">SMK Negeri 1 Ratahan</div>
+                <div class="entry-date">2021 - 2024</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Keterampilan</div>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h4>Hard Skills</h4>
+                    <p>HTML5, CSS, JavaScript, Python</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Soft Skills</h4>
+                    <p>Teamwork, Problem Solving, Communication, Time Management</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="print-button">
+            <button onclick="window.print()">🖨️ Cetak CV</button>
+        </div>
+    </div>
+</body>
+</html>
